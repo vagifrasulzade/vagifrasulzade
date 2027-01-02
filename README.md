@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6a11cb&height=200&section=header&text=Vagif%20Rasulzade&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Backend%20%26%20AI&descSize=20&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6a11cb&height=200&section=header&text=Vagif%20Rasulzade&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%7C%20Data%20Scientist%20%7C%20Software%20Engineer&descSize=20&descAlignY=58" width="100%" />
 
 <p align="center">
   <a href="https://github.com/vagifrasulzade">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=Software+Engineer+%F0%9F%92%BB;Backend+Developer+%7C+Java+%26+Python+%E2%9A%99%EF%B8%8F;AI+%2F+ML+Enthusiast+%F0%9F%A4%96;Mobile+Apps+with+React+Native+%26+Flutter+%F0%9F%93%B1;Turning+ideas+into+scalable+systems+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=AI+Engineer+%F0%9F%A4%96;Data+Scientist+%F0%9F%93%8A;Software+Engineer+%F0%9F%92%BB;Python+%7C+Node.js+%7C+TypeScript+%7C+Go+%E2%9A%99%EF%B8%8F;Turning+data+into+intelligent+products+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
@@ -12,24 +12,23 @@
 
 <h2>Hi there <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"></h2>
 
-I am a Software Engineer focused on building scalable, secure, and well-structured backend systems with **Java (Spring Boot)** and **Python (FastAPI, Django, Flask)**.
-Alongside backend development, I work on **Artificial Intelligence and Machine Learning** — from training models on real-world data to integrating intelligent features into production applications.
-I also build **cross-platform mobile apps** with React Native and Flutter, connecting them to the APIs I design.
-I enjoy API design, database architecture, and clean system design, and I'm always looking for ways to bring backend engineering and AI closer together.
+I am an **AI Engineer, Data Scientist and Software Engineer** who builds intelligent, data-driven products end to end.
+I train and evaluate **Machine Learning / Deep Learning** models, turn raw data into insights, and ship them behind **scalable backend APIs** written in **Python, Node.js, TypeScript and Go**.
+I also build **web and mobile apps** with React, Next.js, React Native and Flutter, and deploy everything with **Docker, Kubernetes and the cloud**.
 
-- 🔭 I'm currently working on **Spring Boot microservices · FastAPI REST APIs · Machine Learning projects (price prediction & regression models)**
+- 🔭 I'm currently working on **AI-powered applications · ML models on real-world data · Backend APIs with FastAPI & NestJS**
 
-- 🌱 I'm currently learning **Spring Security · Spring Cloud · Microservices · FastAPI · Django · Flask · Machine Learning with Python · LLM integration · React Native & Flutter**
+- 🌱 I'm currently learning **LLMs & RAG · Deep Learning · MLOps · Go (Gin) · Kubernetes · Cloud (AWS & Azure)**
 
-- 👯 I'm looking to collaborate on **Open-source backend projects · Java/Spring Boot and Python (FastAPI, Django, Flask) applications · AI-powered tools · Mobile apps**
+- 👯 I'm looking to collaborate on **AI / ML projects · Data Science · Open-source backend & full-stack apps**
 
-- 🤝 I'm looking for help with **System Design · Distributed Systems · DevOps & Cloud**
+- 🤝 I'm looking for help with **System Design · Distributed Systems · MLOps**
 
-- 💬 Ask me about **Java · Spring Boot · Python · FastAPI · Django · Flask · REST APIs · SQL · Machine Learning · React Native**
+- 💬 Ask me about **Python · Machine Learning · Data Science · FastAPI · Node.js · TypeScript · REST APIs · SQL**
 
 - 📫 How to reach me **vaqufresulzade@gmail.com**
 
-- ⚡ Fun fact **I enjoy turning ideas into clean, scalable backend systems — and making them a little smarter with AI.**
+- ⚡ Fun fact **I enjoy turning data and ideas into intelligent, scalable products.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -38,59 +37,58 @@ I enjoy API design, database architecture, and clean system design, and I'm alwa
 
 <h3 align="center">🧰 Tech Stack 🧰</h3>
 
+**Languages**
+<p align="left">
+<img src="https://skillicons.dev/icons?i=py,nodejs,ts,js,go&theme=light" alt="languages" />
+</p>
+
 **Backend**
 <p align="left">
-<img src="https://skillicons.dev/icons?i=java,spring,py,fastapi,django,flask&theme=light" alt="backend" />
+<img src="https://skillicons.dev/icons?i=fastapi,django,flask,express,nestjs&theme=light" alt="backend" />
+<br/>
+<img src="https://img.shields.io/badge/Gin-00ADD8?style=for-the-badge&logo=gin&logoColor=white" alt="Gin" />
+<img src="https://img.shields.io/badge/REST_API-0E75B6?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" />
+<img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
+<img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI" />
 </p>
 
-**Java & Spring Ecosystem**
+**AI / ML & Data Science**
 <p align="left">
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
-<img src="https://img.shields.io/badge/Spring_Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Cloud" />
-<img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Data JPA" />
-<img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate" />
-<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
-<img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-</p>
-
-**AI / ML**
-<p align="left">
-<img src="https://skillicons.dev/icons?i=py,sklearn&theme=light" alt="ai-ml" />
-</p>
-
-**Mobile**
-<p align="left">
-<img src="https://skillicons.dev/icons?i=react,flutter,dart,androidstudio&theme=light" alt="mobile" />
+<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,r&theme=light" alt="ai-ml" />
+<br/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
 </p>
 
 **Databases**
 <p align="left">
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite&theme=light" alt="databases" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&theme=light" alt="databases" />
 </p>
 
 **DevOps & Cloud**
 <p align="left">
-<img src="https://skillicons.dev/icons?i=docker,linux,aws,azure,git,github&theme=light" alt="devops" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,linux,aws,azure,githubactions,git,github&theme=light" alt="devops" />
+</p>
+
+**Mobile**
+<p align="left">
+<img src="https://skillicons.dev/icons?i=react,flutter,dart&theme=light" alt="mobile" />
 </p>
 
 **Frontend**
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=light" alt="frontend" />
-</p>
-
-**API & Documentation**
-<p align="left">
-<img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
-<img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-<img src="https://img.shields.io/badge/REST_API-0E75B6?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" />
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=light" alt="frontend" />
 </p>
 
 **Tools & IDEs**
 <p align="left">
-<img src="https://skillicons.dev/icons?i=idea,pycharm,vscode,postman&theme=light" alt="tools" />
+<img src="https://skillicons.dev/icons?i=vscode,pycharm,postman&theme=light" alt="tools" />
 </p>
 
 <h3 align="center">🔥 GitHub Streak 🔥</h3>
